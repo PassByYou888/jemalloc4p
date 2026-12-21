@@ -46,8 +46,8 @@ jemalloc for delphi/fpc compatible(win/linux/ros)
 
 - linux编译会根据系统自动生成,树莓派4p大概2分钟左右完成
 - 编译后把**libjemalloc.so**考到工程目录
-	- 用nm命令查看一下导出符号,**nm ./libjemalloc.so**,不同环境会影响构建出来的导出符号
-	- 在工程引入jemalloc4p.pas后编译,如果发现undefined refence xxx这类东西,需要修改一下导出符号
+  - 用nm命令查看一下导出符号,**nm ./libjemalloc.so**,不同环境会影响构建出来的导出符号
+  - 在工程引入jemalloc4p.pas后编译,如果发现undefined refence xxx这类东西,需要修改一下导出符号
 + **ZServer4D**如果用fpc在linux跑,上了jemalloc4p,不会再出现收发速度慢的问题
 - 使用**ZServer4D**开发IOT板子,jemalloc4p是必备库,不多解释
 - ubuntu这类linux如果是裸系统需要提前部署一些东西，sudo apt-get install autoconf automake libtool
