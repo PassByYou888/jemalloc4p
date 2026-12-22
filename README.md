@@ -3,6 +3,8 @@
 > **开发理念：以人类为中心，借助 AI 的力量。** 老张的所有项目都坚持这一原则：离开 AI 之后，人类仍然可以胜任并接手现有的开发。例如，你现在使用一个仓库的代码继续开发，可以完全脱离 AI，依靠源码、文档和常规工程流程独立完成；AI 只是加速开发的力量，不是接手项目的门槛。
 jemalloc for delphi/fpc compatible(win/linux/ros)
 
+---
+
 ## 系统支持
 
 - ARM Linux
@@ -16,12 +18,15 @@ jemalloc for delphi/fpc compatible(win/linux/ros)
 - server2019
 - ROS
 
+---
+
 ## 编译器和IDE平台支持
 
 - delphiXE10以上的版本
 - fpc
 - codetyphon
 
+---
 
 ## 制作jemalloc4p的导火索
 
@@ -30,6 +35,7 @@ jemalloc for delphi/fpc compatible(win/linux/ros)
 - 我的开源项目 **ZServer4D/ZAI/zAnaylsis** 这些库如果放到FPC,MM是个大问题
 - **jemalloc** 目前是FPC程序可挂载MM库的最佳选择
 
+---
 
 ## 构建检查
 
@@ -90,11 +96,19 @@ by.qq600585
 
 ---
 
+## 项目依赖关系
+
+- 本仓库为独立项目，未声明对其他同系列仓库的强制依赖；构建与运行所需的工具链、第三方组件与模型等条件见上文对应章节。
+
+---
+
 ## 技术体系构成
 
 按项目源码文件归类：
 
 - 基础库体系（S01）
+
+---
 
 ## 代码量统计
 
@@ -117,3 +131,9 @@ by.qq600585
 - DeepSeek（deepseek-v4-pro 白天价）：约 ¥2.93（$0.41）
 - Claude（Claude Sonnet 5.5/5.6）：约 ¥6.30（$0.89）
 - GPT（GPT-6.2 Sol）：约 ¥6.30（$0.89）
+
+---
+
+## 关于作者
+
+**老张（QQ: 600585）** — 独立开发者（PassByYou888），长期维护 Z 系开源项目。项目与反馈：<https://github.com/PassByYou888>。
