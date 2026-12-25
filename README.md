@@ -1,10 +1,12 @@
-# jemalloc for pascal
+# jemalloc4p：Pascal 版 jemalloc
 
 > **Z 系开源项目导航**：本项目属于 Z 系开源生态。项目入口 [zpascal.net/](https://zpascal.net/) · 能力与下载总览 [zpascal.net](https://zpascal.net/) · 桌面工作台 [Z-Studio](https://zpascal.net/zstudio.html) · 开源主页 [GitHub @PassByYou888](https://github.com/PassByYou888) · 问题反馈 [Issues](https://github.com/PassByYou888/jemalloc4p/issues)
 
+> 中文版：[README.md](README.md) | English version: [README_en.md](README_en.md)
 
 > **开发理念：以人类为中心，借助 AI 的力量。** 老张的所有项目都坚持这一原则：离开 AI 之后，人类仍然可以胜任并接手现有的开发。例如，你现在使用一个仓库的代码继续开发，可以完全脱离 AI，依靠源码、文档和常规工程流程独立完成；AI 只是加速开发的力量，不是接手项目的门槛。
-jemalloc for delphi/fpc compatible(win/linux/ros)
+
+适用于 Delphi 与 FPC 的 jemalloc 兼容实现（支持 Windows、Linux 与 ROS）。
 
 ---
 
@@ -51,7 +53,6 @@ jemalloc for delphi/fpc compatible(win/linux/ros)
 - 64位系统使用 **jemalloc_X64.dll** 
 - windows已在引入代码自动区分系统,把jemalloc4p.pas包含进工程后自动生效
 - **提示：windows预编译库需要vcruntime依赖库(vs2022)**
-
 
 ### Linux 编译后才能用
 
